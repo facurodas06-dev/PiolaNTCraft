@@ -243,6 +243,17 @@
           }
         },
         {
+          "id": "generated.forgemod:CustomSkinLoader_Universal-15.1:1.0.0@jar",
+          "name": "CustomSkinLoader_Universal-15.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 222917,
+            "MD5": "6d417b41f644d30b9b42b117087c68c5",
+            "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/CustomSkinLoader_Universal-15.1.jar"
+          }
+        },
+        {
           "id": "generated.forgemod:Decocraft-2.6.3_1.12.2:1.0.0@jar",
           "name": "Decocraft-2.6.3_1.12.2",
           "type": "ForgeMod",
@@ -361,6 +372,17 @@
             "MD5": "c6c5d7ac10daa1253a263e295d5cdb41",
             "path": "mods/Explorercraft-2.2.13.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/Explorercraft-2.2.13.jar"
+          }
+        },
+        {
+          "id": "generated.forgemod:fancymenu_forge_2.13.2_MC_1.12-1.12.2:1.0.0@jar",
+          "name": "fancymenu_forge_2.13.2_MC_1.12-1.12.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1049836,
+            "MD5": "a61ff5cac56305113eb44c33321b8161",
+            "path": "mods/fancymenu_forge_2.13.2_MC_1.12-1.12.2.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/fancymenu_forge_2.13.2_MC_1.12-1.12.2.jar"
           }
         },
         {
@@ -504,6 +526,17 @@
             "MD5": "8160b970fc14cff30dff2785bb9f964c",
             "path": "mods/journeymap-1.12.2-5.7.1.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/journeymap-1.12.2-5.7.1.jar"
+          }
+        },
+        {
+          "id": "generated.forgemod:konkrete_forge_1.6.1_MC_1.12-1.12.2:1.0.0@jar",
+          "name": "konkrete_forge_1.6.1_MC_1.12-1.12.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 618150,
+            "MD5": "4d1b45bfe08b3f7babe7cbea0214ca97",
+            "path": "mods/konkrete_forge_1.6.1_MC_1.12-1.12.2.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/konkrete_forge_1.6.1_MC_1.12-1.12.2.jar"
           }
         },
         {
