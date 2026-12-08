@@ -386,6 +386,17 @@
           }
         },
         {
+          "id": "generated.forgemod:HadEnoughItems_1.12.2-4.38.1:1.0.0@jar",
+          "name": "HadEnoughItems_1.12.2-4.38.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1056015,
+            "MD5": "77529e214e79048b2a63a9df21d71636",
+            "path": "mods/HadEnoughItems_1.12.2-4.38.1.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/HadEnoughItems_1.12.2-4.38.1.jar"
+          }
+        },
+        {
           "id": "generated.forgemod:Harvest-1.12-1.2.8-25:1.0.0@jar",
           "name": "Harvest-1.12-1.2.8-25",
           "type": "ForgeMod",
