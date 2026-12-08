@@ -122,6 +122,17 @@
           }
         },
         {
+          "id": "generated.forgemod:BetterFps-1.4.8:1.0.0@jar",
+          "name": "BetterFps-1.4.8",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 155196,
+            "MD5": "d36f4d3c0f96e99a9a1ad2e8eeda1fc4",
+            "path": "mods/BetterFps-1.4.8.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/BetterFps-1.4.8.jar"
+          }
+        },
+        {
           "id": "generated.forgemod:BiomesOPlenty-1.12.2-7.0.1.2441-universal:1.0.0@jar",
           "name": "BiomesOPlenty-1.12.2-7.0.1.2441-universal",
           "type": "ForgeMod",
@@ -394,6 +405,17 @@
             "MD5": "c1b823295baf4c1e27bd2128409a23f9",
             "path": "mods/fencejumper-1.12-1.0.5.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/fencejumper-1.12-1.0.5.jar"
+          }
+        },
+        {
+          "id": "generated.forgemod:foamfix-0.10.15-1.12.2:1.0.0@jar",
+          "name": "foamfix-0.10.15-1.12.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 229335,
+            "MD5": "6e09e228316900fc2c1d74e18a8b790f",
+            "path": "mods/foamfix-0.10.15-1.12.2.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/foamfix-0.10.15-1.12.2.jar"
           }
         },
         {
