@@ -122,17 +122,6 @@
           }
         },
         {
-          "id": "generated.forgemod:BetterFps-1.4.8:1.0.0@jar",
-          "name": "BetterFps-1.4.8",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 155196,
-            "MD5": "d36f4d3c0f96e99a9a1ad2e8eeda1fc4",
-            "path": "mods/BetterFps-1.4.8.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/BetterFps-1.4.8.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:BiomesOPlenty-1.12.2-7.0.1.2441-universal:1.0.0@jar",
           "name": "BiomesOPlenty-1.12.2-7.0.1.2441-universal",
           "type": "ForgeMod",
