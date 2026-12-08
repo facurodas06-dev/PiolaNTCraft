@@ -100,6 +100,17 @@
           }
         },
         {
+          "id": "generated.forgemod:BetterFps-1.4.8:1.0.0@jar",
+          "name": "BetterFps-1.4.8",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 155196,
+            "MD5": "d36f4d3c0f96e99a9a1ad2e8eeda1fc4",
+            "path": "mods/BetterFps-1.4.8.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/BetterFps-1.4.8.jar"
+          }
+        },
+        {
           "id": "generated.forgemod:BiomesOPlenty-1.12.2-7.0.1.2441-universal:1.0.0@jar",
           "name": "BiomesOPlenty-1.12.2-7.0.1.2441-universal",
           "type": "ForgeMod",
@@ -320,14 +331,14 @@
           }
         },
         {
-          "id": "generated.forgemod:foamfix-0.10.8-1.12.2:1.0.0@jar",
-          "name": "foamfix-0.10.8-1.12.2",
+          "id": "generated.forgemod:foamfix-0.10.15-1.12.2:1.0.0@jar",
+          "name": "foamfix-0.10.15-1.12.2",
           "type": "ForgeMod",
           "artifact": {
-            "size": 201515,
-            "MD5": "a5f21c6feac6732a6fce381198054662",
-            "path": "mods/foamfix-0.10.8-1.12.2.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/foamfix-0.10.8-1.12.2.jar"
+            "size": 229335,
+            "MD5": "6e09e228316900fc2c1d74e18a8b790f",
+            "path": "mods/foamfix-0.10.15-1.12.2.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/foamfix-0.10.15-1.12.2.jar"
           }
         },
         {
@@ -416,17 +427,6 @@
             "MD5": "743179bc3a8f50751efbb019acc759a9",
             "path": "mods/ironchest-1.12.2-7.0.72.847.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/ironchest-1.12.2-7.0.72.847.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:journeymap-1.12.2-5.7.1:1.0.0@jar",
-          "name": "journeymap-1.12.2-5.7.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 6990968,
-            "MD5": "8160b970fc14cff30dff2785bb9f964c",
-            "path": "mods/journeymap-1.12.2-5.7.1.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/journeymap-1.12.2-5.7.1.jar"
           }
         },
         {
@@ -617,6 +617,17 @@
           }
         },
         {
+          "id": "generated.forgemod:OptiFine_1.12.2_HD_U_F5 (1):1.0.0@jar",
+          "name": "OptiFine_1.12.2_HD_U_F5 (1)",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2598821,
+            "MD5": "043ac1db6f7441ea4cf31bcb621aff0b",
+            "path": "mods/OptiFine_1.12.2_HD_U_F5 (1).jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/OptiFine_1.12.2_HD_U_F5%20(1).jar"
+          }
+        },
+        {
           "id": "generated.forgemod:OreLib-1.12.2-3.6.0.1:1.0.0@jar",
           "name": "OreLib-1.12.2-3.6.0.1",
           "type": "ForgeMod",
@@ -680,17 +691,6 @@
             "MD5": "a5db162ce5ad16451d8d961bea8a24f0",
             "path": "mods/QualityTools-1.0.7_for_1.12.2.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/QualityTools-1.0.7_for_1.12.2.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:Quark-r1.6-179:1.0.0@jar",
-          "name": "Quark-r1.6-179",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 3877577,
-            "MD5": "dfcfa70d244f0435a5ff2b28037a324b",
-            "path": "mods/Quark-r1.6-179.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/Quark-r1.6-179.jar"
           }
         },
         {
@@ -856,6 +856,28 @@
             "MD5": "be6dfd614d16560f467aba1ee2341b75",
             "path": "mods/wolfarmor-1.12.2-3.4.1.1-UNIVERSAL-signed.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/wolfarmor-1.12.2-3.4.1.1-UNIVERSAL-signed.jar"
+          }
+        },
+        {
+          "id": "generated.forgemod:xaerominimap-forge-1.12.2-26.6.0:1.0.0@jar",
+          "name": "xaerominimap-forge-1.12.2-26.6.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2030024,
+            "MD5": "d4fb3d6688b255c9acb564db37c3eb0d",
+            "path": "mods/xaerominimap-forge-1.12.2-26.6.0.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/xaerominimap-forge-1.12.2-26.6.0.jar"
+          }
+        },
+        {
+          "id": "generated.forgemod:xaeroworldmap-forge-1.12.2-1.47.0:1.0.0@jar",
+          "name": "xaeroworldmap-forge-1.12.2-1.47.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 943127,
+            "MD5": "5de2d0a956c06f45e05af72aafb731d7",
+            "path": "mods/xaeroworldmap-forge-1.12.2-1.47.0.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/xaeroworldmap-forge-1.12.2-1.47.0.jar"
           }
         },
         {
