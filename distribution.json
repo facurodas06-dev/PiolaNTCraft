@@ -496,17 +496,6 @@
           }
         },
         {
-          "id": "generated.forgemod:jei_1.12.2-4.15.0.268 (1):1.0.0@jar",
-          "name": "jei_1.12.2-4.15.0.268 (1)",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 647239,
-            "MD5": "02f985065e7a2fdd17196b3030a067a4",
-            "path": "mods/jei_1.12.2-4.15.0.268 (1).jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/jei_1.12.2-4.15.0.268%20(1).jar"
-          }
-        },
-        {
           "id": "generated.forgemod:journeymap-1.12.2-5.7.1:1.0.0@jar",
           "name": "journeymap-1.12.2-5.7.1",
           "type": "ForgeMod",
