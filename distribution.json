@@ -397,17 +397,6 @@
           }
         },
         {
-          "id": "generated.forgemod:foamfix-0.10.15-1.12.2:1.0.0@jar",
-          "name": "foamfix-0.10.15-1.12.2",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 229335,
-            "MD5": "6e09e228316900fc2c1d74e18a8b790f",
-            "path": "mods/foamfix-0.10.15-1.12.2.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/foamfix-0.10.15-1.12.2.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:foamfix-0.10.8-1.12.2:1.0.0@jar",
           "name": "foamfix-0.10.8-1.12.2",
           "type": "ForgeMod",
