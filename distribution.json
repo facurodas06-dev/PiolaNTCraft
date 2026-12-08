@@ -859,6 +859,17 @@
           }
         },
         {
+          "id": "generated.forgemod:xaerolib-forge-1.12.2-1.7.3:1.0.0@jar",
+          "name": "xaerolib-forge-1.12.2-1.7.3",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 617566,
+            "MD5": "1514d7b54e4c4b6d291ac10047046d9c",
+            "path": "mods/xaerolib-forge-1.12.2-1.7.3.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/xaerolib-forge-1.12.2-1.7.3.jar"
+          }
+        },
+        {
           "id": "generated.forgemod:xaerominimap-forge-1.12.2-26.6.0:1.0.0@jar",
           "name": "xaerominimap-forge-1.12.2-26.6.0",
           "type": "ForgeMod",
