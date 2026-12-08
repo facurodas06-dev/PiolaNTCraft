@@ -1000,6 +1000,28 @@
             "path": "mods/[1.12.2]+SecurityCraft+v1.8.14.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/%5B1.12.2%5D%2BSecurityCraft%2Bv1.8.14.jar"
           }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 36,
+            "MD5": "285955711ba5257454fdbd1bf5733ee0",
+            "path": "options.txt",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/options.txt"
+          }
+        },
+        {
+          "id": "resourcepack/PIOLANTpack.zip",
+          "name": "PIOLANTpack.zip",
+          "type": "File",
+          "artifact": {
+            "size": 14457360,
+            "MD5": "24af8eb753c634cf9efe3ae54fd6dfab",
+            "path": "resourcepack/PIOLANTpack.zip",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/resourcepack/PIOLANTpack.zip"
+          }
         }
       ]
     }
