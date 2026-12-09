@@ -188,6 +188,17 @@
           }
         },
         {
+          "id": "generated.forgemod:CTM-MC1.12.2-1.0.2.31:1.0.0@jar",
+          "name": "CTM-MC1.12.2-1.0.2.31",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 199045,
+            "MD5": "77a8bb5486c97e3eaa6f45e5bd768864",
+            "path": "mods/CTM-MC1.12.2-1.0.2.31.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/CTM-MC1.12.2-1.0.2.31.jar"
+          }
+        },
+        {
           "id": "generated.forgemod:CustomNPCs_1.12.2-(01Oct19) (1):1.0.0@jar",
           "name": "CustomNPCs_1.12.2-(01Oct19) (1)",
           "type": "ForgeMod",
