@@ -166,17 +166,6 @@
           }
         },
         {
-          "id": "generated.forgemod:Creeping+Nether-2.2.2:1.0.0@jar",
-          "name": "Creeping+Nether-2.2.2",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 296017,
-            "MD5": "26a6a919229deef1c47776f553966a69",
-            "path": "mods/Creeping+Nether-2.2.2.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/Creeping%2BNether-2.2.2.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:CTM-MC1.12.2-1.0.2.31:1.0.0@jar",
           "name": "CTM-MC1.12.2-1.0.2.31",
           "type": "ForgeMod",
@@ -185,17 +174,6 @@
             "MD5": "77a8bb5486c97e3eaa6f45e5bd768864",
             "path": "mods/CTM-MC1.12.2-1.0.2.31.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/CTM-MC1.12.2-1.0.2.31.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:CustomNPCs_1.12.2-(01Oct19) (1):1.0.0@jar",
-          "name": "CustomNPCs_1.12.2-(01Oct19) (1)",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 10440159,
-            "MD5": "e8f289624d99a67ee3b78c6524b96b45",
-            "path": "mods/CustomNPCs_1.12.2-(01Oct19) (1).jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/CustomNPCs_1.12.2-(01Oct19)%20(1).jar"
           }
         },
         {
@@ -419,17 +397,6 @@
           }
         },
         {
-          "id": "generated.forgemod:Magneticraft_1.12-2.8.3-dev:1.0.0@jar",
-          "name": "Magneticraft_1.12-2.8.3-dev",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 6774639,
-            "MD5": "db0fe391b95fba3d08713c178246186e",
-            "path": "mods/Magneticraft_1.12-2.8.3-dev.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/Magneticraft_1.12-2.8.3-dev.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:Mantle-1.12-1.3.3.55:1.0.0@jar",
           "name": "Mantle-1.12-1.3.3.55",
           "type": "ForgeMod",
@@ -449,28 +416,6 @@
             "MD5": "e622b8365b9a1190b3b6cc042854e870",
             "path": "mods/Mekanism-1.12.2-9.8.3.390.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/Mekanism-1.12.2-9.8.3.390.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:MemeInABottle-1.12.X-2.1.1:1.0.0@jar",
-          "name": "MemeInABottle-1.12.X-2.1.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 22232003,
-            "MD5": "ae1af6912a9ff14c339f33d98c1ee676",
-            "path": "mods/MemeInABottle-1.12.X-2.1.1.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/MemeInABottle-1.12.X-2.1.1.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:modelloader-1.1.7:1.0.0@jar",
-          "name": "modelloader-1.1.7",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 371460,
-            "MD5": "ae1049918906f33cfa573808a67dd23a",
-            "path": "mods/modelloader-1.1.7.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/modelloader-1.1.7.jar"
           }
         },
         {
@@ -584,17 +529,6 @@
           }
         },
         {
-          "id": "generated.forgemod:railcraft-12.0.0:1.0.0@jar",
-          "name": "railcraft-12.0.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 5541089,
-            "MD5": "b6f0592e8f5c24d07fe065f1c97c8fda",
-            "path": "mods/railcraft-12.0.0.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/railcraft-12.0.0.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:rustic-1.1.2:1.0.0@jar",
           "name": "rustic-1.1.2",
           "type": "ForgeMod",
@@ -606,17 +540,6 @@
           }
         },
         {
-          "id": "generated.forgemod:signpost-1.12.2-1.08.3:1.0.0@jar",
-          "name": "signpost-1.12.2-1.08.3",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 465440,
-            "MD5": "55d65e8e354196e0d8307a37a75ceee3",
-            "path": "mods/signpost-1.12.2-1.08.3.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/signpost-1.12.2-1.08.3.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:SpartanShields-1.12.2-1.5.0:1.0.0@jar",
           "name": "SpartanShields-1.12.2-1.5.0",
           "type": "ForgeMod",
@@ -625,6 +548,17 @@
             "MD5": "c05197718078563e29e1a8dab672551d",
             "path": "mods/SpartanShields-1.12.2-1.5.0.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/SpartanShields-1.12.2-1.5.0.jar"
+          }
+        },
+        {
+          "id": "generated.forgemod:SpartanWeaponry-1.12.2-1.6.1:1.0.0@jar",
+          "name": "SpartanWeaponry-1.12.2-1.6.1",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 2371089,
+            "MD5": "90292ccf55c8cfd35f7d788ba44931c9",
+            "path": "mods/SpartanWeaponry-1.12.2-1.6.1.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/SpartanWeaponry-1.12.2-1.6.1.jar"
           }
         },
         {
@@ -691,28 +625,6 @@
             "MD5": "1b2539435252ef52f7181927fa6c4976",
             "path": "mods/Unique+Enchantments+V1.12.2-1.8.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/Unique%2BEnchantments%2BV1.12.2-1.8.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:VariedCommodities_1.12.2(21nov19):1.0.0@jar",
-          "name": "VariedCommodities_1.12.2(21nov19)",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1567926,
-            "MD5": "c4abbbf3e8705c5be1769f7617041803",
-            "path": "mods/VariedCommodities_1.12.2(21nov19).jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/VariedCommodities_1.12.2(21nov19).jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:vending-1.12.2-3.0.1.2:1.0.0@jar",
-          "name": "vending-1.12.2-3.0.1.2",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 389773,
-            "MD5": "a89b3bbf606f97572f78daf5bb734c77",
-            "path": "mods/vending-1.12.2-3.0.1.2.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/vending-1.12.2-3.0.1.2.jar"
           }
         },
         {
