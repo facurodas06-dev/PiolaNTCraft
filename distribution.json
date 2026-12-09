@@ -709,8 +709,8 @@
           "name": "config.txt",
           "type": "File",
           "artifact": {
-            "size": 1714,
-            "MD5": "e0c788e527626f9572f13cf4cb0a5660",
+            "size": 1715,
+            "MD5": "0206f021243c7b844be90d6ade450007",
             "path": "config/fancymenu/config.txt",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/config.txt"
           }
