@@ -419,6 +419,17 @@
           }
         },
         {
+          "id": "generated.forgemod:lycanitesmobs-1.12.2-2.0.7.2:1.0.0@jar",
+          "name": "lycanitesmobs-1.12.2-2.0.7.2",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 80300509,
+            "MD5": "c7736c7b47d88b98abb27c1fb22b164b",
+            "path": "mods/lycanitesmobs-1.12.2-2.0.7.2.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/lycanitesmobs-1.12.2-2.0.7.2.jar"
+          }
+        },
+        {
           "id": "generated.forgemod:MagmaMonsters-0.3.0:1.0.0@jar",
           "name": "MagmaMonsters-0.3.0",
           "type": "ForgeMod",
@@ -870,14 +881,102 @@
           }
         },
         {
-          "id": "resourcepack/PIOLANTpack.zip",
-          "name": "PIOLANTpack.zip",
+          "id": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_0.png",
+          "name": "panorama_0.png",
           "type": "File",
           "artifact": {
-            "size": 14457360,
-            "MD5": "24af8eb753c634cf9efe3ae54fd6dfab",
-            "path": "resourcepack/PIOLANTpack.zip",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/resourcepack/PIOLANTpack.zip"
+            "size": 2357179,
+            "MD5": "9382f5ab46c4d6f4c919826321f24425",
+            "path": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_0.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/resourcepack/PIOLANTCRAFT%20TP/assets/minecraft/textures/gui/title/background/panorama_0.png"
+          }
+        },
+        {
+          "id": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_1.png",
+          "name": "panorama_1.png",
+          "type": "File",
+          "artifact": {
+            "size": 2357179,
+            "MD5": "9382f5ab46c4d6f4c919826321f24425",
+            "path": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_1.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/resourcepack/PIOLANTCRAFT%20TP/assets/minecraft/textures/gui/title/background/panorama_1.png"
+          }
+        },
+        {
+          "id": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_2.png",
+          "name": "panorama_2.png",
+          "type": "File",
+          "artifact": {
+            "size": 2357179,
+            "MD5": "9382f5ab46c4d6f4c919826321f24425",
+            "path": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_2.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/resourcepack/PIOLANTCRAFT%20TP/assets/minecraft/textures/gui/title/background/panorama_2.png"
+          }
+        },
+        {
+          "id": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_3.png",
+          "name": "panorama_3.png",
+          "type": "File",
+          "artifact": {
+            "size": 2357179,
+            "MD5": "9382f5ab46c4d6f4c919826321f24425",
+            "path": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_3.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/resourcepack/PIOLANTCRAFT%20TP/assets/minecraft/textures/gui/title/background/panorama_3.png"
+          }
+        },
+        {
+          "id": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_4.png",
+          "name": "panorama_4.png",
+          "type": "File",
+          "artifact": {
+            "size": 2357179,
+            "MD5": "9382f5ab46c4d6f4c919826321f24425",
+            "path": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_4.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/resourcepack/PIOLANTCRAFT%20TP/assets/minecraft/textures/gui/title/background/panorama_4.png"
+          }
+        },
+        {
+          "id": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_5.png",
+          "name": "panorama_5.png",
+          "type": "File",
+          "artifact": {
+            "size": 2357179,
+            "MD5": "9382f5ab46c4d6f4c919826321f24425",
+            "path": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/background/panorama_5.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/resourcepack/PIOLANTCRAFT%20TP/assets/minecraft/textures/gui/title/background/panorama_5.png"
+          }
+        },
+        {
+          "id": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/texto.png",
+          "name": "texto.png",
+          "type": "File",
+          "artifact": {
+            "size": 273967,
+            "MD5": "72348b6b269d651c7328854e1eb75561",
+            "path": "resourcepack/PIOLANTCRAFT TP/assets/minecraft/textures/gui/title/texto.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/resourcepack/PIOLANTCRAFT%20TP/assets/minecraft/textures/gui/title/texto.png"
+          }
+        },
+        {
+          "id": "resourcepack/PIOLANTCRAFT TP/pack.mcmeta",
+          "name": "pack.mcmeta",
+          "type": "File",
+          "artifact": {
+            "size": 154,
+            "MD5": "6ae72da55f2c92695b195811c0570018",
+            "path": "resourcepack/PIOLANTCRAFT TP/pack.mcmeta",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/resourcepack/PIOLANTCRAFT%20TP/pack.mcmeta"
+          }
+        },
+        {
+          "id": "resourcepack/PIOLANTCRAFT TP/pack.png",
+          "name": "pack.png",
+          "type": "File",
+          "artifact": {
+            "size": 172499,
+            "MD5": "fc626a0ae5bd3fc0ddbcecf696c3e47a",
+            "path": "resourcepack/PIOLANTCRAFT TP/pack.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/resourcepack/PIOLANTCRAFT%20TP/pack.png"
           }
         }
       ]
