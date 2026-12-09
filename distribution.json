@@ -45,28 +45,6 @@
           }
         },
         {
-          "id": "generated.forgemod:Aroma1997Core-1.12.2-2.0.0.2.b165:1.0.0@jar",
-          "name": "Aroma1997Core-1.12.2-2.0.0.2.b165",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 398657,
-            "MD5": "71d19fc0c4c6c67e45c0914c3e846394",
-            "path": "mods/Aroma1997Core-1.12.2-2.0.0.2.b165.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/Aroma1997Core-1.12.2-2.0.0.2.b165.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:AromaBackup-1.12.2-2.1.1.4:1.0.0@jar",
-          "name": "AromaBackup-1.12.2-2.1.1.4",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 139446,
-            "MD5": "bf3cd3446876ee9c672dadf34db9f807",
-            "path": "mods/AromaBackup-1.12.2-2.1.1.4.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/AromaBackup-1.12.2-2.1.1.4.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:athenaeum-1.12.2-1.17.4:1.0.0@jar",
           "name": "athenaeum-1.12.2-1.17.4",
           "type": "ForgeMod",
@@ -342,28 +320,6 @@
           }
         },
         {
-          "id": "generated.forgemod:industrialcraft-2-2.8.171-ex112:1.0.0@jar",
-          "name": "industrialcraft-2-2.8.171-ex112",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 8359226,
-            "MD5": "529f54feae372ab9ab826823258304b0",
-            "path": "mods/industrialcraft-2-2.8.171-ex112.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/industrialcraft-2-2.8.171-ex112.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:ironchest-1.12.2-7.0.72.847:1.0.0@jar",
-          "name": "ironchest-1.12.2-7.0.72.847",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 956692,
-            "MD5": "743179bc3a8f50751efbb019acc759a9",
-            "path": "mods/ironchest-1.12.2-7.0.72.847.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/ironchest-1.12.2-7.0.72.847.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:konkrete_forge_1.6.1_MC_1.12-1.12.2:1.0.0@jar",
           "name": "konkrete_forge_1.6.1_MC_1.12-1.12.2",
           "type": "ForgeMod",
@@ -529,17 +485,6 @@
           }
         },
         {
-          "id": "generated.forgemod:QualityTools-1.0.7_for_1.12.2:1.0.0@jar",
-          "name": "QualityTools-1.0.7_for_1.12.2",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 83553,
-            "MD5": "a5db162ce5ad16451d8d961bea8a24f0",
-            "path": "mods/QualityTools-1.0.7_for_1.12.2.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/QualityTools-1.0.7_for_1.12.2.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:rustic-1.1.2:1.0.0@jar",
           "name": "rustic-1.1.2",
           "type": "ForgeMod",
@@ -570,17 +515,6 @@
             "MD5": "90292ccf55c8cfd35f7d788ba44931c9",
             "path": "mods/SpartanWeaponry-1.12.2-1.6.1.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/SpartanWeaponry-1.12.2-1.6.1.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:TConstruct-1.12.2-2.13.0.183:1.0.0@jar",
-          "name": "TConstruct-1.12.2-2.13.0.183",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 4023372,
-            "MD5": "710d64342d41042b7d6ced891448e727",
-            "path": "mods/TConstruct-1.12.2-2.13.0.183.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/TConstruct-1.12.2-2.13.0.183.jar"
           }
         },
         {
@@ -680,17 +614,6 @@
             "MD5": "99996774ced05042e9955d76ed8c8d19",
             "path": "mods/XL-Food-Mod-1.12.2-1.9.2.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/XL-Food-Mod-1.12.2-1.9.2.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:xpbook-1.12-0.0.3-beta:1.0.0@jar",
-          "name": "xpbook-1.12-0.0.3-beta",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 16044,
-            "MD5": "705d01bca0a71c1990245cb2c80d03cb",
-            "path": "mods/xpbook-1.12-0.0.3-beta.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/xpbook-1.12-0.0.3-beta.jar"
           }
         },
         {
