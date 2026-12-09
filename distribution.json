@@ -320,28 +320,6 @@
           }
         },
         {
-          "id": "generated.forgemod:furniture-6.3.1-1.12.2:1.0.0@jar",
-          "name": "furniture-6.3.1-1.12.2",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 2435626,
-            "MD5": "7e4f4d160032658e095eff8221977800",
-            "path": "mods/furniture-6.3.1-1.12.2.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/furniture-6.3.1-1.12.2.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:future-mc-0.1.13:1.0.0@jar",
-          "name": "future-mc-0.1.13",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 4822482,
-            "MD5": "5305524c58d71c712d3398511ccb8dca",
-            "path": "mods/future-mc-0.1.13.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/future-mc-0.1.13.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:HadEnoughItems_1.12.2-4.38.1:1.0.0@jar",
           "name": "HadEnoughItems_1.12.2-4.38.1",
           "type": "ForgeMod",
@@ -452,28 +430,6 @@
           }
         },
         {
-          "id": "generated.forgemod:malisiscore-1.12.2-6.5.1:1.0.0@jar",
-          "name": "malisiscore-1.12.2-6.5.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1939783,
-            "MD5": "ccc183a97d7b9688a49bf29b61343f49",
-            "path": "mods/malisiscore-1.12.2-6.5.1.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/malisiscore-1.12.2-6.5.1.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:malisisdoors-1.12.2-7.3.0:1.0.0@jar",
-          "name": "malisisdoors-1.12.2-7.3.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1741669,
-            "MD5": "6d0f129ff9a05f84add5b2209a6d0284",
-            "path": "mods/malisisdoors-1.12.2-7.3.0.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/malisisdoors-1.12.2-7.3.0.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:Mantle-1.12-1.3.3.55:1.0.0@jar",
           "name": "Mantle-1.12-1.3.3.55",
           "type": "ForgeMod",
@@ -518,17 +474,6 @@
           }
         },
         {
-          "id": "generated.forgemod:ModernLights-1.0.3_1.12:1.0.0@jar",
-          "name": "ModernLights-1.0.3_1.12",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 100883,
-            "MD5": "2df4c67e989492a4ec410d07362049ad",
-            "path": "mods/ModernLights-1.0.3_1.12.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/ModernLights-1.0.3_1.12.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:Morpheus-1.12.2-3.5.106:1.0.0@jar",
           "name": "Morpheus-1.12.2-3.5.106",
           "type": "ForgeMod",
@@ -570,17 +515,6 @@
             "MD5": "fa78941ae301b3b9347f6d8e55f894f8",
             "path": "mods/NetherEx-1.12.2-2.1.5.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/NetherEx-1.12.2-2.1.5.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:OnlinePicFrame_v1.4.37_mc1.12.2:1.0.0@jar",
-          "name": "OnlinePicFrame_v1.4.37_mc1.12.2",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 78294,
-            "MD5": "7802fc8d507db38744b4e31ca2e2c64e",
-            "path": "mods/OnlinePicFrame_v1.4.37_mc1.12.2.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/OnlinePicFrame_v1.4.37_mc1.12.2.jar"
           }
         },
         {
@@ -727,17 +661,6 @@
           }
         },
         {
-          "id": "generated.forgemod:tmemes-1.12.2-1.0.9:1.0.0@jar",
-          "name": "tmemes-1.12.2-1.0.9",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 62449,
-            "MD5": "12b39cf5cf968e9d602273dc0992a995",
-            "path": "mods/tmemes-1.12.2-1.0.9.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/tmemes-1.12.2-1.0.9.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:tombstone-3.7.3-1.12.2:1.0.0@jar",
           "name": "tombstone-3.7.3-1.12.2",
           "type": "ForgeMod",
@@ -746,6 +669,17 @@
             "MD5": "1414867a6f9d0d0a8331f0c7b59258cd",
             "path": "mods/tombstone-3.7.3-1.12.2.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/tombstone-3.7.3-1.12.2.jar"
+          }
+        },
+        {
+          "id": "generated.forgemod:twilightforest-1.12.2-3.10.1013-universal:1.0.0@jar",
+          "name": "twilightforest-1.12.2-3.10.1013-universal",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 28721750,
+            "MD5": "49ba19277c2bfbcf65aa93173292812b",
+            "path": "mods/twilightforest-1.12.2-3.10.1013-universal.jar",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/twilightforest-1.12.2-3.10.1013-universal.jar"
           }
         },
         {
