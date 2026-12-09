@@ -111,17 +111,6 @@
           }
         },
         {
-          "id": "generated.forgemod:CameraObscura-1.0.3:1.0.0@jar",
-          "name": "CameraObscura-1.0.3",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 310051,
-            "MD5": "40a1acf10f64732b748a17a1f56cf437",
-            "path": "mods/CameraObscura-1.0.3.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/CameraObscura-1.0.3.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:candyworld-1.1.5:1.0.0@jar",
           "name": "candyworld-1.1.5",
           "type": "ForgeMod",
