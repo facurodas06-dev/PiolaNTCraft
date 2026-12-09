@@ -430,17 +430,6 @@
           }
         },
         {
-          "id": "generated.forgemod:Mekanism-1.12.2-9.8.3.390:1.0.0@jar",
-          "name": "Mekanism-1.12.2-9.8.3.390",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 7863657,
-            "MD5": "e622b8365b9a1190b3b6cc042854e870",
-            "path": "mods/Mekanism-1.12.2-9.8.3.390.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/Mekanism-1.12.2-9.8.3.390.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:Morpheus-1.12.2-3.5.106:1.0.0@jar",
           "name": "Morpheus-1.12.2-3.5.106",
           "type": "ForgeMod",
@@ -592,28 +581,6 @@
             "MD5": "710d64342d41042b7d6ced891448e727",
             "path": "mods/TConstruct-1.12.2-2.13.0.183.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/TConstruct-1.12.2-2.13.0.183.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:thutcore-1.12.2-5.21.0:1.0.0@jar",
-          "name": "thutcore-1.12.2-5.21.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 503447,
-            "MD5": "478d0dfef6d0db003258de094637af6e",
-            "path": "mods/thutcore-1.12.2-5.21.0.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/thutcore-1.12.2-5.21.0.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:thuttech-1.12.2-6.1.6:1.0.0@jar",
-          "name": "thuttech-1.12.2-6.1.6",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 92887,
-            "MD5": "7d6aaaff394ca76ae6c9838c0b1d17d9",
-            "path": "mods/thuttech-1.12.2-6.1.6.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/thuttech-1.12.2-6.1.6.jar"
           }
         },
         {
