@@ -1,0 +1,211 @@
+type = menu
+
+customization-meta {
+  identifier = net.minecraft.client.gui.GuiMainMenu
+  randomgroup = 1
+  renderorder = foreground
+  randommode = false
+  randomonlyfirsttime = false
+}
+
+customization {
+  path = config/fancymenu/customization/background.png
+  action = texturizebackground
+}
+
+customization {
+  keepaspectratio = false
+  action = backgroundoptions
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_multiplayer_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  orientation = mid-left
+  x = 14
+  action = movebutton
+  y = 17
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  width = 100
+  action = resizebutton
+  height = 22
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  action = setbuttonlabel
+  value = 
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/customization/opcihover.png
+  backgroundnormal = config/fancymenu/customization/opciones.png
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  orientation = mid-left
+  x = 14
+  action = movebutton
+  y = 53
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  width = 100
+  action = resizebutton
+  height = 22
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  action = setbuttonlabel
+  value = 
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = config/fancymenu/customization/salirhover.png
+  backgroundnormal = config/fancymenu/customization/salir.png
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_language_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_singleplayer_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:forge_titlescreen_mods_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_realms_button%
+  action = hidebutton
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 94
+  width = 268
+  action = deep_customization_element:title_screen_forge_top
+  actionid = 0ac5943c-35c0-4bfb-b07d-5ee2a5a9afe21796782310989
+  y = 4
+  height = 19
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 2
+  width = 161
+  action = deep_customization_element:title_screen_branding
+  actionid = 63381a10-5db4-469d-a53c-f5eeb1d83aad1796782311001
+  y = 204
+  height = 50
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 227
+  width = 228
+  action = deep_customization_element:title_screen_forge_copyright
+  actionid = 0a81c6c9-e686-49df-b11e-54f231b0dcf41796782311001
+  y = 236
+  height = 9
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 331
+  width = 13
+  action = deep_customization_element:title_screen_realms_notification
+  actionid = 64aa4e6c-d81d-4d8a-af24-644c0f54106c1796782311001
+  y = 164
+  height = 13
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 91
+  width = 274
+  action = deep_customization_element:title_screen_logo
+  actionid = d91ec16e-2c9d-4a3e-8aaa-3f50355d54db1796782311002
+  y = 30
+  height = 52
+}
+
+customization {
+  orientation = original
+  splash_color = #ffff00
+  hidden = true
+  x = 0
+  width = 60
+  splash_rotation = -20
+  action = deep_customization_element:title_screen_splash
+  actionid = 2f7dc67b-4a9f-45a0-a3ee-cb0fe7acb19a1796782311002
+  y = 0
+  height = 30
+}
+
+customization {
+  path = config/fancymenu/customization/logo.png
+  orientation = top-left
+  x = 31
+  width = 65
+  actionid = cde846be-7a24-4e6c-ab59-7f30841b74e21796782426061
+  action = addtexture
+  y = 6
+  height = 61
+}
+
+customization {
+  path = config/fancymenu/customization/texto.png
+  orientation = top-left
+  x = 6
+  width = 120
+  actionid = cd3df5ca-e080-4d64-90d6-5c3f736a1ad41796782455634
+  action = addtexture
+  y = 73
+  height = 22
+}
+
+customization {
+  orientation = mid-left
+  restartbackgroundanimations = true
+  buttonaction = joinserver;piolantcraft.falix.gg%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/customization/jugarhover.png
+  label = 
+  loopbackgroundanimations = true
+  x = 14
+  width = 100
+  action = addbutton
+  actionid = e5cd522f-1126-4f2e-9f4c-a8eef14e70ff1796783003697
+  y = -18
+  backgroundnormal = config/fancymenu/customization/jugar.png
+  height = 22
+}
+

@@ -738,6 +738,237 @@
           }
         },
         {
+          "id": "config/fancymenu/config.txt",
+          "name": "config.txt",
+          "type": "File",
+          "artifact": {
+            "size": 1714,
+            "MD5": "e0c788e527626f9572f13cf4cb0a5660",
+            "path": "config/fancymenu/config.txt",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/config.txt"
+          }
+        },
+        {
+          "id": "config/fancymenu/customizablemenus.txt",
+          "name": "customizablemenus.txt",
+          "type": "File",
+          "artifact": {
+            "size": 68,
+            "MD5": "5aa808ff1fc4ed810d2a2fa03ff6f853",
+            "path": "config/fancymenu/customizablemenus.txt",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/customizablemenus.txt"
+          }
+        },
+        {
+          "id": "config/fancymenu/customization/background.png",
+          "name": "background.png",
+          "type": "File",
+          "artifact": {
+            "size": 755495,
+            "MD5": "59639865c6007d6265b5d3875f7b69be",
+            "path": "config/fancymenu/customization/background.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/customization/background.png"
+          }
+        },
+        {
+          "id": "config/fancymenu/customization/jugar.png",
+          "name": "jugar.png",
+          "type": "File",
+          "artifact": {
+            "size": 56611,
+            "MD5": "094716ed789e41d6853c6c5fe502ae4b",
+            "path": "config/fancymenu/customization/jugar.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/customization/jugar.png"
+          }
+        },
+        {
+          "id": "config/fancymenu/customization/jugarhover.png",
+          "name": "jugarhover.png",
+          "type": "File",
+          "artifact": {
+            "size": 40958,
+            "MD5": "0d304906120e252b66efcda8657aec5d",
+            "path": "config/fancymenu/customization/jugarhover.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/customization/jugarhover.png"
+          }
+        },
+        {
+          "id": "config/fancymenu/customization/logo.png",
+          "name": "logo.png",
+          "type": "File",
+          "artifact": {
+            "size": 172499,
+            "MD5": "fc626a0ae5bd3fc0ddbcecf696c3e47a",
+            "path": "config/fancymenu/customization/logo.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/customization/logo.png"
+          }
+        },
+        {
+          "id": "config/fancymenu/customization/menuinicial.txt",
+          "name": "menuinicial.txt",
+          "type": "File",
+          "artifact": {
+            "size": 4788,
+            "MD5": "db0eb1e485b23af3431689c24f89413f",
+            "path": "config/fancymenu/customization/menuinicial.txt",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/customization/menuinicial.txt"
+          }
+        },
+        {
+          "id": "config/fancymenu/customization/opcihover.png",
+          "name": "opcihover.png",
+          "type": "File",
+          "artifact": {
+            "size": 72424,
+            "MD5": "2abda108c14f484c2e4621aaccefd539",
+            "path": "config/fancymenu/customization/opcihover.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/customization/opcihover.png"
+          }
+        },
+        {
+          "id": "config/fancymenu/customization/opciones.png",
+          "name": "opciones.png",
+          "type": "File",
+          "artifact": {
+            "size": 95371,
+            "MD5": "5018b33d06d59a9842048ee9683d0720",
+            "path": "config/fancymenu/customization/opciones.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/customization/opciones.png"
+          }
+        },
+        {
+          "id": "config/fancymenu/customization/salir.png",
+          "name": "salir.png",
+          "type": "File",
+          "artifact": {
+            "size": 51229,
+            "MD5": "ea01b9f21a473884c6dce20da856d2b0",
+            "path": "config/fancymenu/customization/salir.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/customization/salir.png"
+          }
+        },
+        {
+          "id": "config/fancymenu/customization/salirhover.png",
+          "name": "salirhover.png",
+          "type": "File",
+          "artifact": {
+            "size": 38823,
+            "MD5": "4d66ae875e50535168e558e4e327e5d6",
+            "path": "config/fancymenu/customization/salirhover.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/customization/salirhover.png"
+          }
+        },
+        {
+          "id": "config/fancymenu/customization/texto.png",
+          "name": "texto.png",
+          "type": "File",
+          "artifact": {
+            "size": 273967,
+            "MD5": "72348b6b269d651c7328854e1eb75561",
+            "path": "config/fancymenu/customization/texto.png",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/customization/texto.png"
+          }
+        },
+        {
+          "id": "config/fancymenu/locals/de_de.local",
+          "name": "de_de.local",
+          "type": "File",
+          "artifact": {
+            "size": 27376,
+            "MD5": "f43e602abc1b3081611a3ee39efa0bdd",
+            "path": "config/fancymenu/locals/de_de.local",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/locals/de_de.local"
+          }
+        },
+        {
+          "id": "config/fancymenu/locals/en_us.local",
+          "name": "en_us.local",
+          "type": "File",
+          "artifact": {
+            "size": 113824,
+            "MD5": "320e2ec6fee20689004105d94cd809af",
+            "path": "config/fancymenu/locals/en_us.local",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/locals/en_us.local"
+          }
+        },
+        {
+          "id": "config/fancymenu/locals/pl_pl.local",
+          "name": "pl_pl.local",
+          "type": "File",
+          "artifact": {
+            "size": 13858,
+            "MD5": "22c68afab02c97f21832b904a5e4413c",
+            "path": "config/fancymenu/locals/pl_pl.local",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/locals/pl_pl.local"
+          }
+        },
+        {
+          "id": "config/fancymenu/locals/pt_br.local",
+          "name": "pt_br.local",
+          "type": "File",
+          "artifact": {
+            "size": 14283,
+            "MD5": "9a91316e7c6e61a7a1e0874f34f77482",
+            "path": "config/fancymenu/locals/pt_br.local",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/locals/pt_br.local"
+          }
+        },
+        {
+          "id": "config/fancymenu/locals/ru_ru.local",
+          "name": "ru_ru.local",
+          "type": "File",
+          "artifact": {
+            "size": 155574,
+            "MD5": "06d4d09969aa81e24ad92ab8d00b178c",
+            "path": "config/fancymenu/locals/ru_ru.local",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/locals/ru_ru.local"
+          }
+        },
+        {
+          "id": "config/fancymenu/locals/uk_ua.local",
+          "name": "uk_ua.local",
+          "type": "File",
+          "artifact": {
+            "size": 147984,
+            "MD5": "617020e85943f6f8e44662d128945f46",
+            "path": "config/fancymenu/locals/uk_ua.local",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/locals/uk_ua.local"
+          }
+        },
+        {
+          "id": "config/fancymenu/locals/zh_cn.local",
+          "name": "zh_cn.local",
+          "type": "File",
+          "artifact": {
+            "size": 52106,
+            "MD5": "20a74fbf1560def5e5528b78fb30fbfe",
+            "path": "config/fancymenu/locals/zh_cn.local",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/locals/zh_cn.local"
+          }
+        },
+        {
+          "id": "config/fancymenu/menu_identifiers.db",
+          "name": "menu_identifiers.db",
+          "type": "File",
+          "artifact": {
+            "size": 10497,
+            "MD5": "7ea7268db5d58f0ed6b4ffe8bec943b9",
+            "path": "config/fancymenu/menu_identifiers.db",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/menu_identifiers.db"
+          }
+        },
+        {
+          "id": "config/fancymenu/user_variables.db",
+          "name": "user_variables.db",
+          "type": "File",
+          "artifact": {
+            "size": 40,
+            "MD5": "eec0f310caf96daa823c26b23cdc031a",
+            "path": "config/fancymenu/user_variables.db",
+            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/files/config/fancymenu/user_variables.db"
+          }
+        },
+        {
           "id": "options.txt",
           "name": "options.txt",
           "type": "File",
