@@ -122,17 +122,6 @@
           }
         },
         {
-          "id": "generated.forgemod:conarm-1.12.2-1.2.5.4:1.0.0@jar",
-          "name": "conarm-1.12.2-1.2.5.4",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 894192,
-            "MD5": "446e4ed35407246b3ebad1b24c230046",
-            "path": "mods/conarm-1.12.2-1.2.5.4.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/conarm-1.12.2-1.2.5.4.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:CreativeCore_v1.10.10_mc1.12.2:1.0.0@jar",
           "name": "CreativeCore_v1.10.10_mc1.12.2",
           "type": "ForgeMod",
