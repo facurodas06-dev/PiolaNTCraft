@@ -452,17 +452,6 @@
           }
         },
         {
-          "id": "generated.forgemod:lycanitesmobs-1.12.2-2.0.7.2:1.0.0@jar",
-          "name": "lycanitesmobs-1.12.2-2.0.7.2",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 80300509,
-            "MD5": "c7736c7b47d88b98abb27c1fb22b164b",
-            "path": "mods/lycanitesmobs-1.12.2-2.0.7.2.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/lycanitesmobs-1.12.2-2.0.7.2.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:MagmaMonsters-0.3.0:1.0.0@jar",
           "name": "MagmaMonsters-0.3.0",
           "type": "ForgeMod",
