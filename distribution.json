@@ -188,17 +188,6 @@
           }
         },
         {
-          "id": "generated.forgemod:CTM-MC1.12.2-1.0.2.31:1.0.0@jar",
-          "name": "CTM-MC1.12.2-1.0.2.31",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 199045,
-            "MD5": "77a8bb5486c97e3eaa6f45e5bd768864",
-            "path": "mods/CTM-MC1.12.2-1.0.2.31.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/CTM-MC1.12.2-1.0.2.31.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:CustomNPCs_1.12.2-(01Oct19) (1):1.0.0@jar",
           "name": "CustomNPCs_1.12.2-(01Oct19) (1)",
           "type": "ForgeMod",
@@ -218,17 +207,6 @@
             "MD5": "6d417b41f644d30b9b42b117087c68c5",
             "path": "mods/CustomSkinLoader_Universal-15.1.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/CustomSkinLoader_Universal-15.1.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:Decocraft-2.6.3_1.12.2:1.0.0@jar",
-          "name": "Decocraft-2.6.3_1.12.2",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 16747522,
-            "MD5": "f9a8eb5ac8e45f1438ef937dc48b882b",
-            "path": "mods/Decocraft-2.6.3_1.12.2.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/Decocraft-2.6.3_1.12.2.jar"
           }
         },
         {
@@ -273,17 +251,6 @@
             "MD5": "d74cf80bca581f249ecc4f1f92d54666",
             "path": "mods/endercrop-1.12.2-1.6.0.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/endercrop-1.12.2-1.6.0.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:Exotic+Birds+1.12.2-3.1.0:1.0.0@jar",
-          "name": "Exotic+Birds+1.12.2-3.1.0",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 2340807,
-            "MD5": "f7d205982b28ea4b4d1f70bfabc07116",
-            "path": "mods/Exotic+Birds+1.12.2-3.1.0.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/Exotic%2BBirds%2B1.12.2-3.1.0.jar"
           }
         },
         {
@@ -661,17 +628,6 @@
           }
         },
         {
-          "id": "generated.forgemod:PTRLib-1.0.4:1.0.0@jar",
-          "name": "PTRLib-1.0.4",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 169483,
-            "MD5": "7cdde85216395abe430a7ff185650370",
-            "path": "mods/PTRLib-1.0.4.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/PTRLib-1.0.4.jar"
-          }
-        },
-        {
           "id": "generated.forgemod:QualityTools-1.0.7_for_1.12.2:1.0.0@jar",
           "name": "QualityTools-1.0.7_for_1.12.2",
           "type": "ForgeMod",
@@ -779,17 +735,6 @@
             "MD5": "1414867a6f9d0d0a8331f0c7b59258cd",
             "path": "mods/tombstone-3.7.3-1.12.2.jar",
             "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/tombstone-3.7.3-1.12.2.jar"
-          }
-        },
-        {
-          "id": "generated.forgemod:twilightforest-1.12.2-3.10.1013-universal:1.0.0@jar",
-          "name": "twilightforest-1.12.2-3.10.1013-universal",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 28721750,
-            "MD5": "49ba19277c2bfbcf65aa93173292812b",
-            "path": "mods/twilightforest-1.12.2-3.10.1013-universal.jar",
-            "url": "https://raw.githubusercontent.com/facurodas06-dev/PiolaNTCraft/main/servers/piolantcraft-1.12.2/forgemods/required/twilightforest-1.12.2-3.10.1013-universal.jar"
           }
         },
         {
